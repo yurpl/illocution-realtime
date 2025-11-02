@@ -1,0 +1,16 @@
+appId: com.illocution.realtime
+productName: Illocution Realtime
+directories:
+  buildResources: build
+files:
+  - dist/**/*
+  - package.json
+  - node_modules/**/*
+mac:
+  category: public.app-category.productivity
+  target: dmg
+win:
+  target: nsis
+linux:
+  target: AppImage
+
